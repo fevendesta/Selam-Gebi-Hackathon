@@ -1,7 +1,7 @@
-# Streetwise Addis
+# ሰላም ጊቢ
 
 ## General Description
-Streetwise Addis is a night-safety map for Addis Ababa. Users can view and report local hazards (broken streetlights, open trenches, flooding, isolated stretches) and active late-night spots, using landmark names people actually navigate by.
+ሰላም ጊቢ is a night-safety map for Addis Ababa. Users can view and report local hazards (broken streetlights, open trenches, flooding, isolated stretches) and active late-night spots, using landmark names people actually navigate by.
 
 ## Development Roles
 * Rediet Leul: Engineering
